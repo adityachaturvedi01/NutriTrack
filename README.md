@@ -1,22 +1,6 @@
 # NutriTrack — Nutrition Tracker & Diet Analysis System 🥗📊
 
-A desktop-based **Nutrition Tracking & Diet Analysis Application** developed for the **CBSE Class 12 Informatics Practices (Subject Code: 065) Project**. Built using **Python, Pandas, Matplotlib, MySQL, and Tkinter**, this project demonstrates end-to-end data handling, relational database connectivity, statistical analysis, and interactive data visualization.
-
----
-
-## 📚 CBSE Class 12 IP Syllabus Alignment
-This project implements core concepts from the **NCERT / Sumita Arora Informatics Practices** curriculum:
-* **Unit 1: Data Handling using Pandas & Data Visualization**
-  * Creating and manipulating **Pandas DataFrames** (`pd.DataFrame`, boolean indexing, `.str.contains()`, `.to_numeric()`, `.fillna()`).
-  * Descriptive statistics using `.mean()`, `.max()`, `.min()`, `.idxmax()`, `.sum()`, and `df.describe()`.
-  * Reading and writing external datasets via **CSV Import/Export** (`pd.read_csv()` and `df.to_csv()`).
-  * Plotting **Bar Charts (`plt.bar`)**, **Horizontal Bar Charts (`plt.barh`)**, **Line Graphs (`plt.plot`)**, and **Histograms (`plt.hist`)** embedded directly into the GUI via `FigureCanvasTkAgg`.
-* **Unit 2: Database Query using SQL**
-  * **DDL & DML Commands:** `CREATE DATABASE`, `CREATE TABLE`, `INSERT INTO`, `UPDATE`, `DELETE`.
-  * **Aggregate Functions & Clauses:** `SUM()`, `COUNT(DISTINCT ...)`, `GROUP BY`, `ORDER BY`.
-  * **SQL Joins:** `LEFT JOIN` between `meal_records` and `food_items`.
-* **Unit 3: Introduction to Computer Networks & MySQL Connectivity**
-  * Python-MySQL integration using `mysql.connector`, parameterized queries, cursors, and transaction commits.
+A desktop-based **Nutrition Tracking & Diet Analysis Application**. Built using **Python, Pandas, Matplotlib, MySQL, and Tkinter**, this project demonstrates end-to-end data handling, relational database connectivity, statistical analysis, and interactive data visualization.
 
 ---
 
